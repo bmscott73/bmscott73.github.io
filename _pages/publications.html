@@ -11,7 +11,7 @@ author_profile: true
 {% for paper in papers %}
   <article class="publication-entry">
     <h3>{{ paper.title | escape }}</h3>
-    <p>{{ paper.authors | escape | replace: 'Benjamin Scott', '<strong>Benjamin Scott</strong>' }}<br>
+    <p>{{ paper.authors | escape | replace: 'Benjamin Scott', '<strong>Benjamin Scott</strong>' | replace: 'B. Scott', '<strong>B. Scott</strong>' }}<br>
     <em>{{ paper.venue | escape }}</em>, {{ paper.year }}.<br>
     Accepted.
     {% if paper.paperurl %}<a href="{{ paper.paperurl | escape }}">Paper</a>{% endif %}</p>

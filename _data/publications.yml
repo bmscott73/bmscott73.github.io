@@ -1,4 +1,14 @@
-# Entries transcribed from PhD-Resume-2026.docx. Update status when decisions change.
+# Accepted publications only; newest conference year first.
+- status: accepted
+  title: "HyperBeam: Codebook-based beamforming for NextG networks"
+  authors: "D. Lovelady, Z. Aljerme, B. Scott, T. Rosing, F. Ponzina"
+  venue: "Design, Automation and Test in Europe Conference (DATE)"
+  year: 2027
+- status: accepted
+  title: "PanAgretti: A Panel-Scale Computing Substrate with Optical Interconnects for Agentic AI Serving"
+  authors: "T. Zhang, R. Baum, J. Kong, B. Scott, Y. Wang, Y. Pan, J. Chen, C. Yang, M. Kang, A. Meng, K. Bergmen, T. Rosing"
+  venue: "Design, Automation and Test in Europe Conference (DATE)"
+  year: 2027
 - status: accepted
   title: "DELEA: Distributed Ensemble Learning for Energy-Efficient IoT Applications"
   authors: "Benjamin Scott, Kaila Rosing, Yi-Yang Chen, Flavio Ponzina"

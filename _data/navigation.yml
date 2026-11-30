@@ -5,5 +5,4 @@ main:
   - title: "Mentoring"
     url: /mentoring/
   - title: "CV"
-    url: /files/cv/resume.docx
-    download: "Benjamin-Scott-Resume.docx"
+    url: /cv/
