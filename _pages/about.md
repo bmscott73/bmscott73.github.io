@@ -15,7 +15,7 @@ I am a Ph.D. student in the Electrical and Computer Engineering Department at Un
 
 ## News
 
-- Nov. 2026 — Congratulations to Tianqi and Drake for leading **PanAgretti** and **HyperBeam**, respectively, both accepted at DATE 2027!
+- Nov. 2026 — Congratulations to Tianqi for leading **PanAgretti** and Drake for leading **HyperBeam**! I co-authored both papers, which were accepted at DATE 2027, and I’m excited to present them in Dresden, Germany.
 - Nov. 2026 — Received the **2nd Place Best Poster Award** at the SDSU 2026 Engineering Graduate Research Symposium.
 - Nov. 2026 — Presented ongoing work on **3D-ICE-Glass** at the PRISM annual review: a fast, calibrated thermal modeling framework for exploring glass photonic packages for agentic AI workloads. Received the **PRISM Runner-up Best Demo Award**. [View poster (PDF)]({{ '/files/presentations/prism-2026-3d-ice-glass-poster.pdf' | relative_url }}) · <a href="{{ '/files/presentations/prism-2026-3d-ice-glass-poster.pdf' | relative_url }}" download>Download poster</a>.
 - Oct. 2026 — Presented my poster, **SatAnomHD: Early Detection of Satellite Telemetry Data Anomalies using Hyperdimensional Computing**, at SPAICE'26 in Leiden, Netherlands. <a href="{{ '/files/presentations/spaice-2026-satanomhd-poster.pptx' | relative_url }}" download>Download poster (PowerPoint)</a>.
